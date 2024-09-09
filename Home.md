@@ -1,6 +1,6 @@
 Welcome to the `scitool` wiki!
 
-- [SCI File Formats](FileFormats)
+- [SCI File Formats](File Formats)
 
 
 
